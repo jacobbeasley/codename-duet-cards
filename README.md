@@ -52,7 +52,16 @@ python scripts/generate_cards.py --all
 
 ### Option 1: With an AI Assistant
 
-Ask your AI assistant to generate a new set (e.g., *"Generate a 150-word Minecraft Codenames Duet set for a 10-year-old"*). It will follow `AGENTS.md` and `.agents/skills/generate-word-set/` to create `sets/<slug>/words.json`, validate it, and render `sets/<slug>/cards.html`.
+Open this repository in your coding agent (such as Antigravity, Claude Code, Codex, or Cursor) and use a prompt like one of these:
+
+- **Create a brand-new themed set:**
+  > *"Generate a 150-word Minecraft Codenames Duet word set for ages 10+, validate it, and render the printable HTML cards."*
+- **Create a set for a specific audience or occasion:**
+  > *"Create a 120-word Family Road Trip Codenames Duet deck with a `TRIP` tag, make sure there are no duplicates or near-duplicates, and build `cards.html`."*
+- **Expand or refine an existing set:**
+  > *"Review `sets/geography/words.json`, replace any obscure words with more recognizable ones, re-validate, and regenerate its printable cards."*
+
+Your agent will automatically follow `AGENTS.md` and `.agents/skills/generate-word-set/` to create `sets/<slug>/words.json`, run `validate_words.py`, and render `sets/<slug>/cards.html`.
 
 ### Option 2: Manually
 
