@@ -8,7 +8,7 @@ import json
 import sys
 from pathlib import Path
 
-CARDS_PER_PAGE = 15
+CARDS_PER_PAGE = 25
 
 
 def load_words(target: Path) -> tuple[dict, list[str]]:

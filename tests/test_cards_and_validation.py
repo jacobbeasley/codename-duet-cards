@@ -11,8 +11,8 @@ from validate_words import validate_word_list  # noqa: E402
 
 
 class TestValidation(unittest.TestCase):
-    def test_valid_15_words(self) -> None:
-        words = [f"WORD{i}" for i in range(15)]
+    def test_valid_25_words(self) -> None:
+        words = [f"WORD{i}" for i in range(25)]
         errors, warnings = validate_word_list(words)
         self.assertEqual(errors, [])
         self.assertEqual(warnings, [])
@@ -24,17 +24,17 @@ class TestValidation(unittest.TestCase):
     def test_plural_and_count_warnings(self) -> None:
         _, warnings = validate_word_list(["STAR", "STARS", "MOON"])
         self.assertTrue(any("Possible plural pair" in w for w in warnings))
-        self.assertTrue(any("not a multiple of 15" in w for w in warnings))
+        self.assertTrue(any("not a multiple of 25" in w for w in warnings))
 
 
 class TestCardGeneration(unittest.TestCase):
     def test_page_chunking_and_dual_facing(self) -> None:
-        words = [f"WORD{i}" for i in range(16)]
+        words = [f"WORD{i}" for i in range(26)]
         doc = build_html("Test Deck", words, tag="TEST")
         self.assertEqual(doc.count('<section class="sheet">'), 2)
-        self.assertEqual(doc.count('class="word-slot word-top'), 16)
-        self.assertEqual(doc.count('class="word-slot word-bottom'), 16)
-        self.assertEqual(doc.count('<span class="tag">TEST</span>'), 16)
+        self.assertEqual(doc.count('class="word-slot word-top'), 26)
+        self.assertEqual(doc.count('class="word-slot word-bottom'), 26)
+        self.assertEqual(doc.count('<span class="tag">TEST</span>'), 26)
 
     def test_html_escaping_and_size_class(self) -> None:
         doc = build_html("A & B", ["ROCK & ROLL"])

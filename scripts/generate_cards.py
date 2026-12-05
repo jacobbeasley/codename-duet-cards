@@ -84,7 +84,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     margin: 16px auto;
     background: #fff;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(5, 1fr);
     grid-template-rows: repeat(5, 1fr);
     border-top: 1px dashed #9ca3af;
     border-left: 1px dashed #9ca3af;
@@ -200,7 +200,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
   <div class="toolbar no-print">
     <div>
       <h1>{title}</h1>
-      <p>{word_count} words &bull; {page_count} US Letter page(s) (15 cards/page) &bull; Print at <strong>100% scale</strong>, Portrait, Black &amp; White</p>
+      <p>{word_count} words &bull; {page_count} US Letter page(s) (25 cards/page) &bull; Print at <strong>100% scale</strong>, Portrait, Black &amp; White</p>
     </div>
     <button type="button" onclick="window.print()">Print Cards</button>
   </div>
