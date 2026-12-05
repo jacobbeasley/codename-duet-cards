@@ -1,0 +1,1414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Red Rising Codenames Duet — Printable Codenames Duet Cards</title>
+<style>
+  @page {
+    size: letter portrait;
+    margin: 0.4in;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    background: #f3f4f6;
+    color: #000;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .toolbar {
+    max-width: 8.5in;
+    margin: 16px auto;
+    padding: 14px 18px;
+    background: #fff;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .toolbar h1 {
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  .toolbar p {
+    font-size: 13px;
+    color: #374151;
+    margin-top: 2px;
+  }
+
+  .toolbar button {
+    background: #111827;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 9px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .toolbar button:hover {
+    background: #374151;
+  }
+
+  .sheet {
+    width: 7.7in;
+    height: 10.2in;
+    margin: 16px auto;
+    background: #fff;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    border-top: 1px dashed #9ca3af;
+    border-left: 1px dashed #9ca3af;
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .sheet:last-of-type {
+    break-after: auto;
+    page-break-after: auto;
+  }
+
+  .card {
+    border-right: 1px dashed #9ca3af;
+    border-bottom: 1px dashed #9ca3af;
+    padding: 0.1in;
+    display: flex;
+    align-items: stretch;
+    justify-content: stretch;
+  }
+
+  .card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border: 1.5px solid #000;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 8px 10px;
+  }
+
+  .deck-corner {
+    position: absolute;
+    bottom: 4px;
+    right: 7px;
+    font-size: 7px;
+    font-weight: 600;
+    color: #9ca3af;
+    letter-spacing: 0.03em;
+  }
+
+  .word-slot {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    line-height: 1.1;
+    text-transform: uppercase;
+    word-break: break-word;
+  }
+
+  .word-top {
+    transform: rotate(180deg);
+  }
+
+  .word-md {
+    font-size: 18px;
+  }
+
+  .word-sm {
+    font-size: 15px;
+  }
+
+  .word-xs {
+    font-size: 12.5px;
+  }
+
+  .divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin: 2px 0;
+  }
+
+  .divider::before,
+  .divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #9ca3af;
+  }
+
+  .tag {
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #4b5563;
+    text-transform: uppercase;
+  }
+
+  @media print {
+    body {
+      background: #fff;
+    }
+    .no-print {
+      display: none !important;
+    }
+    .sheet {
+      margin: 0;
+      width: 100%;
+      height: 10.2in;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="toolbar no-print">
+    <div>
+      <h1>Red Rising Codenames Duet</h1>
+      <p>150 words &bull; 10 US Letter page(s) (15 cards/page) &bull; Print at <strong>100% scale</strong>, Portrait, Black &amp; White</p>
+    </div>
+    <button type="button" onclick="window.print()">Print Cards</button>
+  </div>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">RED</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">RED</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GOLD</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">GOLD</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SILVER</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">SILVER</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">OBSIDIAN</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">OBSIDIAN</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PINK</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">PINK</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">VIOLET</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">VIOLET</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GRAY</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">GRAY</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BLUE</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">BLUE</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">COPPER</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">COPPER</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ORANGE</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">ORANGE</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">YELLOW</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">YELLOW</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">WHITE</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">WHITE</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BROWN</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">BROWN</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GREEN</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">GREEN</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PEERLESS</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">PEERLESS</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DARROW</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">DARROW</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">REAPER</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">REAPER</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">MUSTANG</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">MUSTANG</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SEVRO</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">SEVRO</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GOBLIN</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">GOBLIN</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CASSIUS</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">CASSIUS</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">JACKAL</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">JACKAL</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PAX</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">PAX</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">EO</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">EO</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">VICTRA</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">VICTRA</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">RAGNAR</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">RAGNAR</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">APOLLONIUS</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">APOLLONIUS</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">MARS</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">MARS</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LUNA</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">LUNA</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ANDROMEDUS</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">ANDROMEDUS</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BELLONA</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">BELLONA</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LYKOS</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">LYKOS</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PHOBOS</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">PHOBOS</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DEIMOS</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">DEIMOS</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">IO</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">IO</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">EUROPA</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">EUROPA</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TITAN</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">TITAN</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">VENUS</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">VENUS</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">MERCURY</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">MERCURY</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">EARTH</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">EARTH</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">RIM</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">RIM</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CORE</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">CORE</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CITADEL</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">CITADEL</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ACADEMY</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">ACADEMY</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">INSTITUTE</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">INSTITUTE</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">OLYMPUS</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">OLYMPUS</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">RAZOR</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">RAZOR</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SLINGBLADE</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">SLINGBLADE</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SCORCHER</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">SCORCHER</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PULSEFIST</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">PULSEFIST</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GRAVBOOT</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">GRAVBOOT</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ARMOR</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">ARMOR</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SHIELD</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">SHIELD</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SABER</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">SABER</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SPEAR</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">SPEAR</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">AXE</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">AXE</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LANCE</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">LANCE</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DAGGER</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">DAGGER</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HAMMER</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">HAMMER</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CANNON</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">CANNON</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">MISSILE</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">MISSILE</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-sm">MORNING STAR</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-sm">MORNING STAR</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-sm">DREADNOUGHT</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-sm">DREADNOUGHT</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">FLAGSHIP</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">FLAGSHIP</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TORCHSHIP</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">TORCHSHIP</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">RIPWING</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">RIPWING</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">POD</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">POD</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DROP</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">DROP</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ORBIT</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">ORBIT</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">FLEET</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">FLEET</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BRIDGE</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">BRIDGE</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HULL</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">HULL</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">THRUSTER</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">THRUSTER</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">VACUUM</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">VACUUM</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ECLIPSE</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">ECLIPSE</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ASTEROID</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">ASTEROID</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HOWLERS</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">HOWLERS</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SOVEREIGN</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">SOVEREIGN</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PRAETORIAN</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">PRAETORIAN</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LANCER</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">LANCER</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HELLDIVER</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">HELLDIVER</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CARVER</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">CARVER</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-sm">ARCHGOVERNOR</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-sm">ARCHGOVERNOR</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">IMPERATOR</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">IMPERATOR</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SYNDICATE</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">SYNDICATE</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">RISING</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">RISING</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SOCIETY</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">SOCIETY</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">REPUBLIC</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">REPUBLIC</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">IRON RAIN</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">IRON RAIN</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TRIUMPH</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">TRIUMPH</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PASSAGE</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">PASSAGE</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">STANDARD</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">STANDARD</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CASTLE</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">CASTLE</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">FORT</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">FORT</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">VALLEY</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">VALLEY</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">RIVER</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">RIVER</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">FOREST</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">FOREST</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SNOW</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">SNOW</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ASH</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">ASH</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">EMBER</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">EMBER</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">WOLF</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">WOLF</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LION</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">LION</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">EAGLE</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">EAGLE</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SNAKE</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">SNAKE</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HORSE</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">HORSE</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SIGIL</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">SIGIL</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DATAPAD</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">DATAPAD</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HOLO</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">HOLO</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CLOAK</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">CLOAK</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">STIM</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">STIM</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">POISON</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">POISON</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SERUM</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">SERUM</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BURN</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">BURN</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ION</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">ION</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SIGNAL</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">SIGNAL</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LASER</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">LASER</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SCANNER</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">SCANNER</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DRONE</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">DRONE</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">JAMMER</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">JAMMER</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BEACON</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">BEACON</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ARES</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">ARES</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">MINERVA</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">MINERVA</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BACCHUS</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">BACCHUS</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DIANA</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">DIANA</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">JUPITER</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">JUPITER</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PLUTO</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">PLUTO</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CERES</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">CERES</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">VULCAN</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">VULCAN</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CROWN</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">CROWN</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">RING</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">RING</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CHAIN</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">CHAIN</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SCAR</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">SCAR</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BLOOD</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">BLOOD</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">FLAME</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">FLAME</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SHADOW</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">SHADOW</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TUNNEL</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">TUNNEL</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DRILL</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">DRILL</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PIT</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">PIT</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">VIPER</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">VIPER</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GHOST</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">GHOST</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">STORM</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">STORM</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">THUNDER</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">THUNDER</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LIGHTNING</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">LIGHTNING</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">COMET</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">COMET</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">MOON</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">MOON</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SUN</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">SUN</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">FORGE</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">FORGE</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">STEEL</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">STEEL</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">STONE</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">STONE</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">THRONE</div>
+        <div class="divider"><span class="tag">RR</span></div>
+        <div class="word-slot word-bottom word-md">THRONE</div>
+        <span class="deck-corner">red-rising</span>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

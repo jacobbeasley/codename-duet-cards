@@ -1,0 +1,1414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bible Codenames Duet — Printable Codenames Duet Cards</title>
+<style>
+  @page {
+    size: letter portrait;
+    margin: 0.4in;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    background: #f3f4f6;
+    color: #000;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .toolbar {
+    max-width: 8.5in;
+    margin: 16px auto;
+    padding: 14px 18px;
+    background: #fff;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .toolbar h1 {
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  .toolbar p {
+    font-size: 13px;
+    color: #374151;
+    margin-top: 2px;
+  }
+
+  .toolbar button {
+    background: #111827;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 9px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .toolbar button:hover {
+    background: #374151;
+  }
+
+  .sheet {
+    width: 7.7in;
+    height: 10.2in;
+    margin: 16px auto;
+    background: #fff;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    border-top: 1px dashed #9ca3af;
+    border-left: 1px dashed #9ca3af;
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .sheet:last-of-type {
+    break-after: auto;
+    page-break-after: auto;
+  }
+
+  .card {
+    border-right: 1px dashed #9ca3af;
+    border-bottom: 1px dashed #9ca3af;
+    padding: 0.1in;
+    display: flex;
+    align-items: stretch;
+    justify-content: stretch;
+  }
+
+  .card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border: 1.5px solid #000;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 8px 10px;
+  }
+
+  .deck-corner {
+    position: absolute;
+    bottom: 4px;
+    right: 7px;
+    font-size: 7px;
+    font-weight: 600;
+    color: #9ca3af;
+    letter-spacing: 0.03em;
+  }
+
+  .word-slot {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    line-height: 1.1;
+    text-transform: uppercase;
+    word-break: break-word;
+  }
+
+  .word-top {
+    transform: rotate(180deg);
+  }
+
+  .word-md {
+    font-size: 18px;
+  }
+
+  .word-sm {
+    font-size: 15px;
+  }
+
+  .word-xs {
+    font-size: 12.5px;
+  }
+
+  .divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin: 2px 0;
+  }
+
+  .divider::before,
+  .divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #9ca3af;
+  }
+
+  .tag {
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #4b5563;
+    text-transform: uppercase;
+  }
+
+  @media print {
+    body {
+      background: #fff;
+    }
+    .no-print {
+      display: none !important;
+    }
+    .sheet {
+      margin: 0;
+      width: 100%;
+      height: 10.2in;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="toolbar no-print">
+    <div>
+      <h1>Bible Codenames Duet</h1>
+      <p>150 words &bull; 10 US Letter page(s) (15 cards/page) &bull; Print at <strong>100% scale</strong>, Portrait, Black &amp; White</p>
+    </div>
+    <button type="button" onclick="window.print()">Print Cards</button>
+  </div>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ADAM</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">ADAM</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">EVE</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">EVE</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">NOAH</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">NOAH</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ABRAHAM</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">ABRAHAM</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ISAAC</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">ISAAC</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">JACOB</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">JACOB</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">JOSEPH</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">JOSEPH</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">MOSES</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">MOSES</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">AARON</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">AARON</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">JOSHUA</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">JOSHUA</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SAMSON</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">SAMSON</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DAVID</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">DAVID</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GOLIATH</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">GOLIATH</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SOLOMON</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">SOLOMON</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ELIJAH</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">ELIJAH</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DANIEL</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">DANIEL</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">JONAH</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">JONAH</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ESTHER</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">ESTHER</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">JESUS</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">JESUS</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">MARY</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">MARY</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PETER</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">PETER</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PAUL</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">PAUL</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">JOHN</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">JOHN</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">THOMAS</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">THOMAS</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">JUDAS</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">JUDAS</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LAZARUS</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">LAZARUS</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BETHLEHEM</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">BETHLEHEM</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">NAZARETH</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">NAZARETH</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">JERUSALEM</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">JERUSALEM</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GALILEE</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">GALILEE</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">MANGER</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">MANGER</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CROSS</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">CROSS</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TOMB</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">TOMB</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-sm">RESURRECTION</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-sm">RESURRECTION</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">EDEN</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">EDEN</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">EGYPT</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">EGYPT</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SINAI</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">SINAI</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">JORDAN</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">JORDAN</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">RED SEA</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">RED SEA</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">JERICHO</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">JERICHO</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BABYLON</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">BABYLON</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">NINEVEH</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">NINEVEH</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SODOM</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">SODOM</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CANAAN</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">CANAAN</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GETHSEMANE</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">GETHSEMANE</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CALVARY</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">CALVARY</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DESERT</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">DESERT</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">WILDERNESS</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">WILDERNESS</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">RIVER</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">RIVER</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">MOUNTAIN</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">MOUNTAIN</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ARK</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">ARK</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">RAINBOW</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">RAINBOW</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">STAFF</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">STAFF</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SLING</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">SLING</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">STONE</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">STONE</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HARP</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">HARP</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CROWN</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">CROWN</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">THRONE</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">THRONE</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TEMPLE</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">TEMPLE</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ALTAR</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">ALTAR</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SCROLL</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">SCROLL</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TABLET</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">TABLET</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LAMP</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">LAMP</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">OIL</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">OIL</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TRUMPET</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">TRUMPET</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SWORD</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">SWORD</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SHIELD</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">SHIELD</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ARMOR</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">ARMOR</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CHARIOT</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">CHARIOT</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ROBE</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">ROBE</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DOVE</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">DOVE</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">RAVEN</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">RAVEN</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LION</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">LION</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LAMB</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">LAMB</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SHEEP</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">SHEEP</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GOAT</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">GOAT</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DONKEY</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">DONKEY</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CAMEL</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">CAMEL</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">WHALE</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">WHALE</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">FISH</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">FISH</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SERPENT</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">SERPENT</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">EAGLE</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">EAGLE</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LOCUST</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">LOCUST</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">FROG</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">FROG</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">OLIVE</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">OLIVE</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">FIG</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">FIG</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">VINE</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">VINE</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">MUSTARD</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">MUSTARD</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">THORN</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">THORN</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LILY</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">LILY</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BREAD</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">BREAD</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">WINE</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">WINE</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">MANNA</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">MANNA</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HONEY</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">HONEY</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">MILK</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">MILK</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">WATER</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">WATER</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SALT</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">SALT</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">WHEAT</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">WHEAT</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GRAIN</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">GRAIN</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BARLEY</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">BARLEY</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GRAPE</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">GRAPE</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">FEAST</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">FEAST</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">FAITH</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">FAITH</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HOPE</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">HOPE</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LOVE</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">LOVE</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GRACE</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">GRACE</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PEACE</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">PEACE</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">MERCY</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">MERCY</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TRUTH</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">TRUTH</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PRAYER</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">PRAYER</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PROPHET</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">PROPHET</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ANGEL</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">ANGEL</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">MIRACLE</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">MIRACLE</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PARABLE</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">PARABLE</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">COVENANT</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">COVENANT</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PROMISE</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">PROMISE</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BLESSING</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">BLESSING</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-sm">FORGIVENESS</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-sm">FORGIVENESS</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">WISDOM</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">WISDOM</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SPIRIT</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">SPIRIT</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LIGHT</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">LIGHT</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">STAR</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">STAR</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ROCK</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">ROCK</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">WELL</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">WELL</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SEED</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">SEED</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TREE</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">TREE</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">FIRE</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">FIRE</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CLOUD</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">CLOUD</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">FLOOD</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">FLOOD</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">WIND</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">WIND</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">STORM</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">STORM</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BOAT</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">BOAT</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">NET</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">NET</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">KEY</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">KEY</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GATE</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">GATE</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DOOR</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">DOOR</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">WALL</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">WALL</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TOWER</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">TOWER</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BRIDGE</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">BRIDGE</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PATH</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">PATH</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">WAY</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">WAY</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HEART</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">HEART</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HAND</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">HAND</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BLOOD</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">BLOOD</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GOLD</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">GOLD</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SILVER</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">SILVER</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PEARL</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">PEARL</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">RING</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">RING</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SEAL</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">SEAL</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">JAR</div>
+        <div class="divider"><span class="tag">BIBLE</span></div>
+        <div class="word-slot word-bottom word-md">JAR</div>
+        <span class="deck-corner">bible</span>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

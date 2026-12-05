@@ -1,0 +1,1414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Star Wars Codenames Duet — Printable Codenames Duet Cards</title>
+<style>
+  @page {
+    size: letter portrait;
+    margin: 0.4in;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    background: #f3f4f6;
+    color: #000;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .toolbar {
+    max-width: 8.5in;
+    margin: 16px auto;
+    padding: 14px 18px;
+    background: #fff;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .toolbar h1 {
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  .toolbar p {
+    font-size: 13px;
+    color: #374151;
+    margin-top: 2px;
+  }
+
+  .toolbar button {
+    background: #111827;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 9px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .toolbar button:hover {
+    background: #374151;
+  }
+
+  .sheet {
+    width: 7.7in;
+    height: 10.2in;
+    margin: 16px auto;
+    background: #fff;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    border-top: 1px dashed #9ca3af;
+    border-left: 1px dashed #9ca3af;
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .sheet:last-of-type {
+    break-after: auto;
+    page-break-after: auto;
+  }
+
+  .card {
+    border-right: 1px dashed #9ca3af;
+    border-bottom: 1px dashed #9ca3af;
+    padding: 0.1in;
+    display: flex;
+    align-items: stretch;
+    justify-content: stretch;
+  }
+
+  .card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border: 1.5px solid #000;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 8px 10px;
+  }
+
+  .deck-corner {
+    position: absolute;
+    bottom: 4px;
+    right: 7px;
+    font-size: 7px;
+    font-weight: 600;
+    color: #9ca3af;
+    letter-spacing: 0.03em;
+  }
+
+  .word-slot {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    line-height: 1.1;
+    text-transform: uppercase;
+    word-break: break-word;
+  }
+
+  .word-top {
+    transform: rotate(180deg);
+  }
+
+  .word-md {
+    font-size: 18px;
+  }
+
+  .word-sm {
+    font-size: 15px;
+  }
+
+  .word-xs {
+    font-size: 12.5px;
+  }
+
+  .divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin: 2px 0;
+  }
+
+  .divider::before,
+  .divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #9ca3af;
+  }
+
+  .tag {
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #4b5563;
+    text-transform: uppercase;
+  }
+
+  @media print {
+    body {
+      background: #fff;
+    }
+    .no-print {
+      display: none !important;
+    }
+    .sheet {
+      margin: 0;
+      width: 100%;
+      height: 10.2in;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="toolbar no-print">
+    <div>
+      <h1>Star Wars Codenames Duet</h1>
+      <p>150 words &bull; 10 US Letter page(s) (15 cards/page) &bull; Print at <strong>100% scale</strong>, Portrait, Black &amp; White</p>
+    </div>
+    <button type="button" onclick="window.print()">Print Cards</button>
+  </div>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ACADEMY</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">ACADEMY</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ACKBAR</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">ACKBAR</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ADMIRAL</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">ADMIRAL</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">AHSOKA</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">AHSOKA</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ALDERAAN</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">ALDERAAN</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ALLIANCE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">ALLIANCE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">AMBUSH</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">AMBUSH</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ANAKIN</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">ANAKIN</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ARMOR</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">ARMOR</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">AT-AT</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">AT-AT</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BANTHA</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">BANTHA</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BB-8</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">BB-8</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BEACON</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">BEACON</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BESKAR</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">BESKAR</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BESPIN</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">BESPIN</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BLADE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">BLADE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BLASTER</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">BLASTER</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BLOCKADE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">BLOCKADE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BOBA FETT</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">BOBA FETT</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BOMBER</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">BOMBER</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BOUNTY</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">BOUNTY</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">C-3PO</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">C-3PO</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CANTINA</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">CANTINA</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CAPE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">CAPE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CARBONITE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">CARBONITE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CARGO</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">CARGO</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CAVE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">CAVE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CHEWBACCA</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">CHEWBACCA</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CLASH</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">CLASH</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CLONE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">CLONE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CLOUD CITY</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">CLOUD CITY</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CODE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">CODE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">COMLINK</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">COMLINK</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CORUSCANT</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">CORUSCANT</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">COUNCIL</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">COUNCIL</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CROWN</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">CROWN</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CRUISER</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">CRUISER</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DAGOBAH</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">DAGOBAH</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DARK</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">DARK</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DEFLECTOR</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">DEFLECTOR</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DETONATOR</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">DETONATOR</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DROID</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">DROID</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">EMPIRE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">EMPIRE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ENDOR</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">ENDOR</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ESCAPE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">ESCAPE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">EWOK</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">EWOK</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">FALCON</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">FALCON</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">FINN</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">FINN</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">FLAME</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">FLAME</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">FORCE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">FORCE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">FOREST</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">FOREST</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">FREIGHTER</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">FREIGHTER</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">FRIGATE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">FRIGATE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GALAXY</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">GALAXY</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GHOST</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">GHOST</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GREEDO</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">GREEDO</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GROGU</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">GROGU</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GUNSHIP</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">GUNSHIP</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HAN</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">HAN</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HELMET</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">HELMET</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HOLOCRON</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">HOLOCRON</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HOLOGRAM</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">HOLOGRAM</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HOPE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">HOPE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HOTH</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">HOTH</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HYPERDRIVE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">HYPERDRIVE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ICE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">ICE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-sm">INTERCEPTOR</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-sm">INTERCEPTOR</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">JABBA</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">JABBA</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">JAKKU</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">JAKKU</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">JAWA</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">JAWA</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">JEDI</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">JEDI</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">JETPACK</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">JETPACK</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">KAMINO</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">KAMINO</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">KASHYYYK</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">KASHYYYK</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">KYBER</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">KYBER</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">KYLO REN</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">KYLO REN</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LANDO</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">LANDO</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LAVA</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">LAVA</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LEIA</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">LEIA</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LIGHTSABER</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">LIGHTSABER</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LUKE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">LUKE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">MACE WINDU</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">MACE WINDU</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">MANDO</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">MANDO</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">MAUL</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">MAUL</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">MOON</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">MOON</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">MUSTAFAR</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">MUSTAFAR</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">MYNOCK</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">MYNOCK</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">NABOO</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">NABOO</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">OBI-WAN</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">OBI-WAN</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ORDER</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">ORDER</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PADAWAN</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">PADAWAN</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PADME</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">PADME</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PALPATINE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">PALPATINE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PHANTOM</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">PHANTOM</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PILOT</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">PILOT</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PIT</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">PIT</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PODRACER</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">PODRACER</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PORG</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">PORG</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PRINCESS</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">PRINCESS</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">R2-D2</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">R2-D2</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">RADAR</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">RADAR</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">RANCOR</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">RANCOR</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-sm">RAZOR CREST</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-sm">RAZOR CREST</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">REBEL</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">REBEL</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">REPUBLIC</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">REPUBLIC</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">RESCUE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">RESCUE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">RETURN</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">RETURN</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">REVENGE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">REVENGE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">REY</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">REY</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ROBE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">ROBE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SAND</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">SAND</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SARLACC</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">SARLACC</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SCARIF</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">SCARIF</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SENATE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">SENATE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SHADOW</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">SHADOW</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SHIELD</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">SHIELD</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SHUTTLE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">SHUTTLE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SIEGE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">SIEGE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SIGNAL</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">SIGNAL</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SITH</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">SITH</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SKIFF</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">SKIFF</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SLAVE I</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">SLAVE I</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SMUGGLER</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">SMUGGLER</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SPARK</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">SPARK</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SPEEDER</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">SPEEDER</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-sm">STORMTROOPER</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-sm">STORMTROOPER</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">STRIKE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">STRIKE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SUN</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">SUN</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SWAMP</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">SWAMP</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TARKIN</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">TARKIN</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TATOOINE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">TATOOINE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TAUNTAUN</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">TAUNTAUN</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TEMPLE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">TEMPLE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">THERMAL</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">THERMAL</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">THRONE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">THRONE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-sm">TIE FIGHTER</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-sm">TIE FIGHTER</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TRACTOR</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">TRACTOR</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TRAP</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">TRAP</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TRENCH</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">TRENCH</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TUSKEN</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">TUSKEN</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TWIN</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">TWIN</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">VADER</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">VADER</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">VAULT</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">VAULT</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">VISOR</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">VISOR</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">WALKER</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">WALKER</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">WAMPA</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">WAMPA</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">WEDGE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">WEDGE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">WOOKIEE</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">WOOKIEE</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">X-WING</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">X-WING</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">YODA</div>
+        <div class="divider"><span class="tag">SW</span></div>
+        <div class="word-slot word-bottom word-md">YODA</div>
+        <span class="deck-corner">star-wars</span>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

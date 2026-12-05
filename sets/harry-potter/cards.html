@@ -1,0 +1,1414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harry Potter Codenames Duet — Printable Codenames Duet Cards</title>
+<style>
+  @page {
+    size: letter portrait;
+    margin: 0.4in;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    background: #f3f4f6;
+    color: #000;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .toolbar {
+    max-width: 8.5in;
+    margin: 16px auto;
+    padding: 14px 18px;
+    background: #fff;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .toolbar h1 {
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  .toolbar p {
+    font-size: 13px;
+    color: #374151;
+    margin-top: 2px;
+  }
+
+  .toolbar button {
+    background: #111827;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 9px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .toolbar button:hover {
+    background: #374151;
+  }
+
+  .sheet {
+    width: 7.7in;
+    height: 10.2in;
+    margin: 16px auto;
+    background: #fff;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    border-top: 1px dashed #9ca3af;
+    border-left: 1px dashed #9ca3af;
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .sheet:last-of-type {
+    break-after: auto;
+    page-break-after: auto;
+  }
+
+  .card {
+    border-right: 1px dashed #9ca3af;
+    border-bottom: 1px dashed #9ca3af;
+    padding: 0.1in;
+    display: flex;
+    align-items: stretch;
+    justify-content: stretch;
+  }
+
+  .card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border: 1.5px solid #000;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 8px 10px;
+  }
+
+  .deck-corner {
+    position: absolute;
+    bottom: 4px;
+    right: 7px;
+    font-size: 7px;
+    font-weight: 600;
+    color: #9ca3af;
+    letter-spacing: 0.03em;
+  }
+
+  .word-slot {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    line-height: 1.1;
+    text-transform: uppercase;
+    word-break: break-word;
+  }
+
+  .word-top {
+    transform: rotate(180deg);
+  }
+
+  .word-md {
+    font-size: 18px;
+  }
+
+  .word-sm {
+    font-size: 15px;
+  }
+
+  .word-xs {
+    font-size: 12.5px;
+  }
+
+  .divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin: 2px 0;
+  }
+
+  .divider::before,
+  .divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #9ca3af;
+  }
+
+  .tag {
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #4b5563;
+    text-transform: uppercase;
+  }
+
+  @media print {
+    body {
+      background: #fff;
+    }
+    .no-print {
+      display: none !important;
+    }
+    .sheet {
+      margin: 0;
+      width: 100%;
+      height: 10.2in;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="toolbar no-print">
+    <div>
+      <h1>Harry Potter Codenames Duet</h1>
+      <p>150 words &bull; 10 US Letter page(s) (15 cards/page) &bull; Print at <strong>100% scale</strong>, Portrait, Black &amp; White</p>
+    </div>
+    <button type="button" onclick="window.print()">Print Cards</button>
+  </div>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HOGWARTS</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">HOGWARTS</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GRYFFINDOR</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">GRYFFINDOR</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SLYTHERIN</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">SLYTHERIN</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">RAVENCLAW</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">RAVENCLAW</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HUFFLEPUFF</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">HUFFLEPUFF</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-sm">DIAGON ALLEY</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-sm">DIAGON ALLEY</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HOGSMEADE</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">HOGSMEADE</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">AZKABAN</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">AZKABAN</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GRINGOTTS</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">GRINGOTTS</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PLATFORM</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">PLATFORM</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DUNGEON</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">DUNGEON</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GREENHOUSE</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">GREENHOUSE</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TOWER</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">TOWER</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GREAT HALL</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">GREAT HALL</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CHAMBER</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">CHAMBER</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HARRY</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">HARRY</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HERMIONE</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">HERMIONE</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">RON</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">RON</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DUMBLEDORE</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">DUMBLEDORE</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SNAPE</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">SNAPE</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HAGRID</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">HAGRID</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">VOLDEMORT</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">VOLDEMORT</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SIRIUS</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">SIRIUS</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DOBBY</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">DOBBY</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LUNA</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">LUNA</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">NEVILLE</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">NEVILLE</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DRACO</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">DRACO</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">MCGONAGALL</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">MCGONAGALL</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BELLATRIX</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">BELLATRIX</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">AUROR</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">AUROR</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">MUGGLE</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">MUGGLE</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HEADMASTER</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">HEADMASTER</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PREFECT</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">PREFECT</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">OWL</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">OWL</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PHOENIX</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">PHOENIX</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HIPPOGRIFF</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">HIPPOGRIFF</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BASILISK</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">BASILISK</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DEMENTOR</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">DEMENTOR</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GOBLIN</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">GOBLIN</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CENTAUR</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">CENTAUR</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">UNICORN</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">UNICORN</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DRAGON</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">DRAGON</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">THESTRAL</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">THESTRAL</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BOGGART</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">BOGGART</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PIXIE</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">PIXIE</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">WEREWOLF</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">WEREWOLF</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TROLL</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">TROLL</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SPIDER</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">SPIDER</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SNAKE</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">SNAKE</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TOAD</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">TOAD</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">RAT</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">RAT</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">WAND</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">WAND</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BROOM</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">BROOM</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CAULDRON</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">CAULDRON</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-sm">SORTING HAT</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-sm">SORTING HAT</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-sm">INVISIBILITY</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-sm">INVISIBILITY</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-sm">TIME TURNER</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-sm">TIME TURNER</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-sm">DELUMINATOR</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-sm">DELUMINATOR</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">MIRROR</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">MIRROR</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HORCRUX</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">HORCRUX</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SNITCH</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">SNITCH</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">QUAFFLE</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">QUAFFLE</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BLUDGER</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">BLUDGER</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SWORD</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">SWORD</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LOCKET</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">LOCKET</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DIADEM</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">DIADEM</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CUP</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">CUP</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PENSIEVE</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">PENSIEVE</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PORTKEY</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">PORTKEY</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HOWLER</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">HOWLER</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">QUILL</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">QUILL</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">EXPECTO</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">EXPECTO</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LUMOS</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">LUMOS</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-sm">EXPELLIARMUS</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-sm">EXPELLIARMUS</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ALOHOMORA</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">ALOHOMORA</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ACCIO</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">ACCIO</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PATRONUS</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">PATRONUS</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">POLYJUICE</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">POLYJUICE</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">FELIX</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">FELIX</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-sm">VERITASERUM</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-sm">VERITASERUM</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CHARM</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">CHARM</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HEX</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">HEX</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CURSE</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">CURSE</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">POTION</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">POTION</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PROPHECY</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">PROPHECY</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">APPARATE</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">APPARATE</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BUTTERBEER</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">BUTTERBEER</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CHOCOLATE</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">CHOCOLATE</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">FROG</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">FROG</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PUMPKIN</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">PUMPKIN</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TREACLE</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">TREACLE</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">JELLY BEAN</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">JELLY BEAN</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HONEYDUKES</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">HONEYDUKES</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">FEAST</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">FEAST</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LEMON DROP</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">LEMON DROP</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">FUDGE</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">FUDGE</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">QUIDDITCH</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">QUIDDITCH</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SEEKER</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">SEEKER</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">KEEPER</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">KEEPER</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CHASER</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">CHASER</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BEATER</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">BEATER</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GOALPOST</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">GOALPOST</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TOURNAMENT</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">TOURNAMENT</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">STADIUM</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">STADIUM</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CLOAK</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">CLOAK</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SCAR</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">SCAR</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GLASSES</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">GLASSES</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LIGHTNING</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">LIGHTNING</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TRAIN</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">TRAIN</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">EXPRESS</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">EXPRESS</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TRUNK</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">TRUNK</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LETTER</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">LETTER</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ENVELOPE</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">ENVELOPE</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">KEY</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">KEY</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">RING</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">RING</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CROWN</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">CROWN</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">STONE</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">STONE</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BOOK</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">BOOK</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DIARY</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">DIARY</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LIBRARY</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">LIBRARY</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CASTLE</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">CASTLE</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">FOREST</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">FOREST</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">LAKE</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">LAKE</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">BRIDGE</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">BRIDGE</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SECRET</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">SECRET</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">RIDDLE</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">RIDDLE</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PORTRAIT</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">PORTRAIT</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GHOST</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">GHOST</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">KNIGHT</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">KNIGHT</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CHESS</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">CHESS</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CANDLE</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">CANDLE</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">FLAME</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">FLAME</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SILVER</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">SILVER</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GOLD</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">GOLD</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">SHADOW</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">SHADOW</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">MOON</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">MOON</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">STAR</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">STAR</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">STORM</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">STORM</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ICE</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">ICE</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">CLOCK</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">CLOCK</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">TORCH</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">TORCH</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">GATE</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">GATE</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">MAP</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">MAP</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">FEATHER</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">FEATHER</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">INK</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">INK</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">PARCHMENT</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">PARCHMENT</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">HERBOLOGY</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">HERBOLOGY</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">ASTRONOMY</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">ASTRONOMY</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-md">DIVINATION</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-md">DIVINATION</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="word-slot word-top word-xs">TRANSFIGURATION</div>
+        <div class="divider"><span class="tag">HP</span></div>
+        <div class="word-slot word-bottom word-xs">TRANSFIGURATION</div>
+        <span class="deck-corner">harry-potter</span>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
