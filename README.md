@@ -14,16 +14,16 @@ A zero-dependency Python toolkit for creating, validating, and printing custom *
 
 ## Included Word Sets
 
-| Set | Slug | Words | Pages | Printable Cards |
-| --- | --- | --- | --- | --- |
-| Bible | `sets/bible` | 150 | 10 | [Open & Print](https://htmlpreview.github.io/?https://github.com/jacobbeasley/codename-duet-cards/blob/main/sets/bible/cards.html) · [Raw HTML](https://raw.githubusercontent.com/jacobbeasley/codename-duet-cards/main/sets/bible/cards.html) |
-| Christmas | `sets/christmas` | 150 | 10 | [Open & Print](https://htmlpreview.github.io/?https://github.com/jacobbeasley/codename-duet-cards/blob/main/sets/christmas/cards.html) · [Raw HTML](https://raw.githubusercontent.com/jacobbeasley/codename-duet-cards/main/sets/christmas/cards.html) |
-| Geography | `sets/geography` | 150 | 10 | [Open & Print](https://htmlpreview.github.io/?https://github.com/jacobbeasley/codename-duet-cards/blob/main/sets/geography/cards.html) · [Raw HTML](https://raw.githubusercontent.com/jacobbeasley/codename-duet-cards/main/sets/geography/cards.html) |
-| Harry Potter | `sets/harry-potter` | 150 | 10 | [Open & Print](https://htmlpreview.github.io/?https://github.com/jacobbeasley/codename-duet-cards/blob/main/sets/harry-potter/cards.html) · [Raw HTML](https://raw.githubusercontent.com/jacobbeasley/codename-duet-cards/main/sets/harry-potter/cards.html) |
-| Kid-Friendly (10+) | `sets/kid-friendly-duet` | 150 | 10 | [Open & Print](https://htmlpreview.github.io/?https://github.com/jacobbeasley/codename-duet-cards/blob/main/sets/kid-friendly-duet/cards.html) · [Raw HTML](https://raw.githubusercontent.com/jacobbeasley/codename-duet-cards/main/sets/kid-friendly-duet/cards.html) |
-| Lord of the Rings | `sets/lord-of-the-rings` | 150 | 10 | [Open & Print](https://htmlpreview.github.io/?https://github.com/jacobbeasley/codename-duet-cards/blob/main/sets/lord-of-the-rings/cards.html) · [Raw HTML](https://raw.githubusercontent.com/jacobbeasley/codename-duet-cards/main/sets/lord-of-the-rings/cards.html) |
-| Red Rising | `sets/red-rising` | 150 | 10 | [Open & Print](https://htmlpreview.github.io/?https://github.com/jacobbeasley/codename-duet-cards/blob/main/sets/red-rising/cards.html) · [Raw HTML](https://raw.githubusercontent.com/jacobbeasley/codename-duet-cards/main/sets/red-rising/cards.html) |
-| Star Wars | `sets/star-wars` | 150 | 10 | [Open & Print](https://htmlpreview.github.io/?https://github.com/jacobbeasley/codename-duet-cards/blob/main/sets/star-wars/cards.html) · [Raw HTML](https://raw.githubusercontent.com/jacobbeasley/codename-duet-cards/main/sets/star-wars/cards.html) |
+| Set | Words | Pages |
+| --- | --- | --- |
+| [Bible](https://htmlpreview.github.io/?https://github.com/jacobbeasley/codename-duet-cards/blob/main/sets/bible/cards.html) | 150 | 10 |
+| [Christmas](https://htmlpreview.github.io/?https://github.com/jacobbeasley/codename-duet-cards/blob/main/sets/christmas/cards.html) | 150 | 10 |
+| [Geography](https://htmlpreview.github.io/?https://github.com/jacobbeasley/codename-duet-cards/blob/main/sets/geography/cards.html) | 150 | 10 |
+| [Harry Potter](https://htmlpreview.github.io/?https://github.com/jacobbeasley/codename-duet-cards/blob/main/sets/harry-potter/cards.html) | 150 | 10 |
+| [Kid-Friendly (10+)](https://htmlpreview.github.io/?https://github.com/jacobbeasley/codename-duet-cards/blob/main/sets/kid-friendly-duet/cards.html) | 150 | 10 |
+| [Lord of the Rings](https://htmlpreview.github.io/?https://github.com/jacobbeasley/codename-duet-cards/blob/main/sets/lord-of-the-rings/cards.html) | 150 | 10 |
+| [Red Rising](https://htmlpreview.github.io/?https://github.com/jacobbeasley/codename-duet-cards/blob/main/sets/red-rising/cards.html) | 150 | 10 |
+| [Star Wars](https://htmlpreview.github.io/?https://github.com/jacobbeasley/codename-duet-cards/blob/main/sets/star-wars/cards.html) | 150 | 10 |
 
 ## Quick Start
 
