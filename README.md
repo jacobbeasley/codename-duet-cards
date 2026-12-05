@@ -4,14 +4,6 @@
 
 A zero-dependency Python toolkit for creating, validating, and printing custom **Codenames Duet** word decks. It turns themed JSON word lists into **black-and-white, dual-facing, print-and-cut HTML cards** formatted for US Letter (`8.5" × 11"`, 15 cards per page).
 
-## Features
-
-- **Zero dependencies:** Pure Python standard library (`python 3.8+`)—no `pip install` required.
-- **Print-ready B&W cards:** Dual-facing (180° rotated) layout so players sitting across from each other can both read every card, with subtle deck tags in the center divider so mixed decks are easy to sort.
-- **Built-in validator:** Checks word count, character length, uppercase formatting, exact duplicates, singular/plural pairs, and compound overlaps.
-- **8 ready-to-print decks:** 150 words (10 pages) per set, validated with zero warnings.
-- **AI-assisted set creation:** Includes `AGENTS.md` and `.agents/skills/` so coding agents can brainstorm, validate, and render new themed decks following Codenames Duet word-design rules.
-
 ## Included Word Sets
 
 | Set | Words | Pages |
@@ -25,28 +17,13 @@ A zero-dependency Python toolkit for creating, validating, and printing custom *
 | [Red Rising](https://htmlpreview.github.io/?https://github.com/jacobbeasley/codename-duet-cards/blob/main/sets/red-rising/cards.html) | 150 | 10 |
 | [Star Wars](https://htmlpreview.github.io/?https://github.com/jacobbeasley/codename-duet-cards/blob/main/sets/star-wars/cards.html) | 150 | 10 |
 
-## Quick Start
+## Features
 
-1. **Validate a word set:**
-   ```powershell
-   python scripts/validate_words.py sets/kid-friendly-duet
-   ```
-2. **Generate printable HTML cards:**
-   ```powershell
-   python scripts/generate_cards.py sets/kid-friendly-duet
-   ```
-3. **Print:** Open `sets/kid-friendly-duet/cards.html` in your browser, click **Print Cards** (or press `Ctrl+P` / `Cmd+P`), and use:
-   - **Paper:** US Letter (`8.5" × 11"`)
-   - **Orientation:** Portrait
-   - **Scale:** `100%` (Actual Size)
-   - **Color:** Black & White
-
-You can also validate or rebuild all sets at once:
-
-```powershell
-python scripts/validate_words.py --all
-python scripts/generate_cards.py --all
-```
+- **Zero dependencies:** Pure Python standard library (`python 3.8+`)—no `pip install` required.
+- **Print-ready B&W cards:** Dual-facing (180° rotated) layout so players sitting across from each other can both read every card, with subtle deck tags in the center divider so mixed decks are easy to sort.
+- **Built-in validator:** Checks word count, character length, uppercase formatting, exact duplicates, singular/plural pairs, and compound overlaps.
+- **8 ready-to-print decks:** 150 words (10 pages) per set, validated with zero warnings.
+- **AI-assisted set creation:** Includes `AGENTS.md` and `.agents/skills/` so coding agents can brainstorm, validate, and render new themed decks following Codenames Duet word-design rules.
 
 ## Creating Custom Word Sets
 
@@ -83,6 +60,29 @@ Create `sets/<slug>/words.json` following this schema:
 - `tag` *(optional)*: Short uppercase label printed subtly in each card's center divider.
 
 Then run `validate_words.py` and `generate_cards.py` on `sets/<slug>`.
+
+## Quick Start
+
+1. **Validate a word set:**
+   ```powershell
+   python scripts/validate_words.py sets/kid-friendly-duet
+   ```
+2. **Generate printable HTML cards:**
+   ```powershell
+   python scripts/generate_cards.py sets/kid-friendly-duet
+   ```
+3. **Print:** Open `sets/kid-friendly-duet/cards.html` in your browser, click **Print Cards** (or press `Ctrl+P` / `Cmd+P`), and use:
+   - **Paper:** US Letter (`8.5" × 11"`)
+   - **Orientation:** Portrait
+   - **Scale:** `100%` (Actual Size)
+   - **Color:** Black & White
+
+You can also validate or rebuild all sets at once:
+
+```powershell
+python scripts/validate_words.py --all
+python scripts/generate_cards.py --all
+```
 
 ## Repository Structure
 
