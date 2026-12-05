@@ -1,5 +1,7 @@
 # Codenames Duet — Custom Word Sets & Printable Cards
 
+![Codenames Duet Printable Cards](assets/promo.jpg)
+
 A zero-dependency Python toolkit for creating, validating, and printing custom **Codenames Duet** word decks. It turns themed JSON word lists into **black-and-white, dual-facing, print-and-cut HTML cards** formatted for US Letter (`8.5" × 11"`, 15 cards per page).
 
 ## Features
