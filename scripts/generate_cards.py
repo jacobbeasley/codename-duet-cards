@@ -63,6 +63,12 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     margin-top: 2px;
   }}
 
+  .toolbar-actions {{
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }}
+
   .toolbar button {{
     background: #111827;
     color: #fff;
@@ -76,6 +82,16 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
   .toolbar button:hover {{
     background: #374151;
+  }}
+
+  .toolbar button.btn-secondary {{
+    background: #fff;
+    color: #111827;
+    border: 1px solid #d1d5db;
+  }}
+
+  .toolbar button.btn-secondary:hover {{
+    background: #f3f4f6;
   }}
 
   .sheet {{
@@ -202,9 +218,30 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       <h1>{title}</h1>
       <p>{word_count} words &bull; {page_count} US Letter page(s) (25 cards/page) &bull; Print at <strong>100% scale</strong>, Portrait, Black &amp; White</p>
     </div>
-    <button type="button" onclick="window.print()">Print Cards</button>
+    <div class="toolbar-actions">
+      <button type="button" class="btn-secondary no-print" onclick="shuffleCards()">Shuffle</button>
+      <button type="button" onclick="window.print()">Print Cards</button>
+    </div>
   </div>
 {pages_html}
+<script>
+  function shuffleCards() {{
+    const sheets = Array.from(document.querySelectorAll('.sheet'));
+    if (!sheets.length) return;
+    const perPage = sheets[0].children.length || 25;
+    const cards = Array.from(document.querySelectorAll('.card:not(.card-blank)'));
+    const blanks = Array.from(document.querySelectorAll('.card.card-blank'));
+    for (let i = cards.length - 1; i > 0; i--) {{
+      const j = Math.floor(Math.random() * (i + 1));
+      [cards[i], cards[j]] = [cards[j], cards[i]];
+    }}
+    const all = cards.concat(blanks);
+    sheets.forEach((sheet, idx) => {{
+      const chunk = all.slice(idx * perPage, (idx + 1) * perPage);
+      sheet.replaceChildren(...chunk);
+    }});
+  }}
+</script>
 </body>
 </html>
 """
